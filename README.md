@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NishantYadav0001/leetcode_record/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/NishantYadav0001/leetcode_record/tree/master/1352-product-of-the-last-k-numbers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NishantYadav0001/leetcode_record/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/NishantYadav0001/leetcode_record/tree/master/2295-replace-elements-in-an-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/NishantYadav0001/leetcode_record/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/NishantYadav0001/leetcode_record/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/NishantYadav0001/leetcode_record/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/NishantYadav0001/leetcode_record/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NishantYadav0001/leetcode_record/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/NishantYadav0001/leetcode_record/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/NishantYadav0001/leetcode_record/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 ## Stack
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/NishantYadav0001/leetcode_record/tree/master/0011-container-with-most-water) |
 | [0143-reorder-list](https://github.com/NishantYadav0001/leetcode_record/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/NishantYadav0001/leetcode_record/tree/master/0160-intersection-of-two-linked-lists) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/NishantYadav0001/leetcode_record/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Recursion
 |  |
 | ------- |
