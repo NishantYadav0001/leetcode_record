@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/NishantYadav0001/leetcode_record/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/NishantYadav0001/leetcode_record/tree/master/0875-koko-eating-bananas) |
+| [0994-rotting-oranges](https://github.com/NishantYadav0001/leetcode_record/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NishantYadav0001/leetcode_record/tree/master/1267-count-servers-that-communicate) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/NishantYadav0001/leetcode_record/tree/master/0207-course-schedule) |
+| [0994-rotting-oranges](https://github.com/NishantYadav0001/leetcode_record/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NishantYadav0001/leetcode_record/tree/master/1267-count-servers-that-communicate) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/NishantYadav0001/leetcode_record/tree/master/0079-word-search) |
+| [0994-rotting-oranges](https://github.com/NishantYadav0001/leetcode_record/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NishantYadav0001/leetcode_record/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NishantYadav0001/leetcode_record/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
