@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/NishantYadav0001/leetcode_record/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/NishantYadav0001/leetcode_record/tree/master/0033-search-in-rotated-sorted-array) |
+| [0056-merge-intervals](https://github.com/NishantYadav0001/leetcode_record/tree/master/0056-merge-intervals) |
 | [0079-word-search](https://github.com/NishantYadav0001/leetcode_record/tree/master/0079-word-search) |
 | [0128-longest-consecutive-sequence](https://github.com/NishantYadav0001/leetcode_record/tree/master/0128-longest-consecutive-sequence) |
 | [0413-arithmetic-slices](https://github.com/NishantYadav0001/leetcode_record/tree/master/0413-arithmetic-slices) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/NishantYadav0001/leetcode_record/tree/master/0056-merge-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0767-reorganize-string](https://github.com/NishantYadav0001/leetcode_record/tree/master/0767-reorganize-string) |
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
@@ -229,4 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/NishantYadav0001/leetcode_record/tree/master/0767-reorganize-string) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/NishantYadav0001/leetcode_record/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
