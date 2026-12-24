@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/NishantYadav0001/leetcode_record/tree/master/0139-word-break) |
 | [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/NishantYadav0001/leetcode_record/tree/master/0413-arithmetic-slices) |
+| [0416-partition-equal-subset-sum](https://github.com/NishantYadav0001/leetcode_record/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NishantYadav0001/leetcode_record/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/NishantYadav0001/leetcode_record/tree/master/0560-subarray-sum-equals-k) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/NishantYadav0001/leetcode_record/tree/master/0139-word-break) |
 | [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/NishantYadav0001/leetcode_record/tree/master/0413-arithmetic-slices) |
+| [0416-partition-equal-subset-sum](https://github.com/NishantYadav0001/leetcode_record/tree/master/0416-partition-equal-subset-sum) |
 | [3665-twisted-mirror-path-count](https://github.com/NishantYadav0001/leetcode_record/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NishantYadav0001/leetcode_record/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/NishantYadav0001/leetcode_record/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/NishantYadav0001/leetcode_record/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -265,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/NishantYadav0001/leetcode_record/tree/master/0139-word-break) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/NishantYadav0001/leetcode_record/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
