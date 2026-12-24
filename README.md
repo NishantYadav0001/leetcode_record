@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/NishantYadav0001/leetcode_record/tree/master/0056-merge-intervals) |
 | [0079-word-search](https://github.com/NishantYadav0001/leetcode_record/tree/master/0079-word-search) |
 | [0128-longest-consecutive-sequence](https://github.com/NishantYadav0001/leetcode_record/tree/master/0128-longest-consecutive-sequence) |
+| [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/NishantYadav0001/leetcode_record/tree/master/0413-arithmetic-slices) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/NishantYadav0001/leetcode_record/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/NishantYadav0001/leetcode_record/tree/master/0022-generate-parentheses) |
+| [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/NishantYadav0001/leetcode_record/tree/master/0413-arithmetic-slices) |
 | [3665-twisted-mirror-path-count](https://github.com/NishantYadav0001/leetcode_record/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NishantYadav0001/leetcode_record/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/NishantYadav0001/leetcode_record/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/NishantYadav0001/leetcode_record/tree/master/0310-minimum-height-trees) |
+| [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/NishantYadav0001/leetcode_record/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
@@ -238,4 +241,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/NishantYadav0001/leetcode_record/tree/master/0056-merge-intervals) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/NishantYadav0001/leetcode_record/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
