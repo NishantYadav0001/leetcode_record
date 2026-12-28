@@ -1,38 +1,36 @@
 class Solution {
-    int [] dr = {0,0,-1,1};
+    int n , m;
+    int [] dr = {0,0,1,-1};
     int [] dc = {1,-1,0,0};
-    public boolean dfs(int i , int j,char [][] board,String word , boolean [][]vis,int k){
+    char [][] board;
+    String word;
+    public boolean dfs(int i,int j,int a,boolean [][] vis){
         vis[i][j] = true;
-        
-        for(int a = 0;a<4;a++){
-            int ni = i + dr[a];
-            int nj = j + dc[a];
-
-            if(Math.min(ni,nj) >= 0 && ni < board.length && nj < board[0].length && board[ni][nj] == word.charAt(k) && !vis[ni][nj]){
-                if(k == word.length()-1) return true;
-                if(dfs(ni,nj,board,word,vis,k+1)) return true;
-          
+        if(a == word.length() - 1) return true;
+        for(int k = 0;k<4;k++){
+            int ni = i + dr[k];
+            int nj = j + dc[k];
+            if(Math.min(ni,nj) >= 0 && ni < n && nj < m &&
+            !vis[ni][nj] && word.charAt(a+1) == board[ni][nj]){
+                if(dfs(ni,nj,a+1,vis)) return true;
             }
-            
         }
         vis[i][j] = false;
         return false;
     }
     public boolean exist(char[][] board, String word) {
-        int n = board.length;
-        int m = board[0].length;
-        boolean [][] vis = new boolean[n][m];
+        n = board.length;
+        m = board[0].length;
+        this.word = word;
+        this.board = board;
+
         for(int i = 0;i<n;i++){
             for(int j = 0;j<m;j++){
-                if(board[i][j] == word.charAt(0) && word.length() == 1) return true;
-                if(board[i][j] == word.charAt(0)){
-                    if(dfs(i,j,board,word,vis,1)){
-                        return true;
-                    }
+                if(board[i][j] == word.charAt(0) && dfs(i,j,0,new boolean[n][m])){
+                    return true;
                 }
             }
         }
-
         return false;
     }
 }
