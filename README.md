@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NishantYadav0001/leetcode_record/tree/master/1267-count-servers-that-communicate) |
+| [1462-course-schedule-iv](https://github.com/NishantYadav0001/leetcode_record/tree/master/1462-course-schedule-iv) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NishantYadav0001/leetcode_record/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/NishantYadav0001/leetcode_record/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/NishantYadav0001/leetcode_record/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/NishantYadav0001/leetcode_record/tree/master/1267-count-servers-that-communicate) |
+| [1462-course-schedule-iv](https://github.com/NishantYadav0001/leetcode_record/tree/master/1462-course-schedule-iv) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/NishantYadav0001/leetcode_record/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -155,12 +157,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/NishantYadav0001/leetcode_record/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/NishantYadav0001/leetcode_record/tree/master/0310-minimum-height-trees) |
+| [1462-course-schedule-iv](https://github.com/NishantYadav0001/leetcode_record/tree/master/1462-course-schedule-iv) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/NishantYadav0001/leetcode_record/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/NishantYadav0001/leetcode_record/tree/master/0310-minimum-height-trees) |
+| [1462-course-schedule-iv](https://github.com/NishantYadav0001/leetcode_record/tree/master/1462-course-schedule-iv) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
