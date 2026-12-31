@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/NishantYadav0001/leetcode_record/tree/master/0210-course-schedule-ii) |
 | [0310-minimum-height-trees](https://github.com/NishantYadav0001/leetcode_record/tree/master/0310-minimum-height-trees) |
 | [1462-course-schedule-iv](https://github.com/NishantYadav0001/leetcode_record/tree/master/1462-course-schedule-iv) |
+| [1791-find-center-of-star-graph](https://github.com/NishantYadav0001/leetcode_record/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
